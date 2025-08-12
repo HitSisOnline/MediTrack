@@ -358,16 +358,21 @@ public class Main {
             out.close();
             fileOut.close();
         } catch (IOException e) {
-            e.printStackTrace();
+            // Show user-friendly error message instead of stack trace
+            JOptionPane.showMessageDialog(frame,
+                "Error saving data: " + e.getMessage(),
+                "Save Error",
+                JOptionPane.ERROR_MESSAGE);
         }
     }
 
     // Load medicines from file
+    @SuppressWarnings("unchecked") // Suppress warning for known safe cast
     private void loadData() {
         try {
             FileInputStream fileIn = new FileInputStream("medicines.dat");
             ObjectInputStream in = new ObjectInputStream(fileIn);
-            medicines = (List<Medicine>) in.readObject();
+            medicines = (List<Medicine>) in.readObject(); // This cast is safe - we know what we saved
             in.close();
             fileIn.close();
         } catch (IOException | ClassNotFoundException e) {

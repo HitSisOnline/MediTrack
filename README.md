@@ -16,6 +16,20 @@ With online ordering and pharmacy wait times, keeping track in advance can save 
 - Automatic stock reduction based on daily usage
 - Low stock alerts (10 days or less remaining)
 
+## Screenshots
+
+- *Main Dashboard*  
+  ![Main Dashboard](screenshots/screenshot_dashboard.png)
+
+- *Add Medicine Window*  
+  ![Add Medicine Window](screenshots/screenshot_add_medicine.png)
+
+- *Low Stock Warning*  
+  ![Low Stock Warning](screenshots/screenshot_low_stock.png)
+
+- *Reminder Popup*  
+  ![Reminder Popup](screenshots/screenshot_reminder.png)
+
 
 ## Why it’s useful
 
